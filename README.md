@@ -6,3 +6,7 @@ Repositório para armazenar resumos sobre Git e Github
 
 - [Documentação Git](https://git-scm.com/doc)
 - [Documentação Github](https://docs.github.com/)
+
+## Site bom pra fazer READMEs
+
+- [readme.so](https://readme.so/pt)
