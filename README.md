@@ -68,3 +68,36 @@ Mescla a branch selecionada com a main
 Deleta um commit (o numero depois de ^ é a quantidade de commits removidos)
 
 `git reset --hard HEAD^1`
+
+Atualiza o repositório local em relação ao remoto
+
+`git pull`
+
+Atualiza o repositório remoto mas não altera o local
+
+`git fetch origin main`
+
+Mostra a diferença da branch remota e a branch local
+
+`git diff`
+
+Clona apenas uma branch do repositório
+
+`git clone URL --branch nome --single-branch`
+
+Armazena alterações
+
+`git stash`
+
+Mostra alterações armazenadas
+
+`git stash list`
+
+Puxa as alterações
+
+`git stash pop`
+
+
+
+
+
